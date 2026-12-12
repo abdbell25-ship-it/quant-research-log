@@ -32,6 +32,14 @@ No edge survived the gates without being carved out of an earlier failure. Bitco
 
 ## Files
 - `research-log.md` : the full log
+- `tools/analysis.py` : reads a CSV of trades and prints win rate, expectancy (R), profit factor and drawdown
+- `examples/sample_trades_FAKE.csv` : made-up sample rows, only to show the format
 - `docs/Final_Verdict_and_Plan.pdf` : one-page verdict and plan
 
 Raw price data, API keys and broker account details are not included.
+
+## Try the analysis script
+```
+python tools/analysis.py examples/sample_trades_FAKE.csv
+```
+The sample file is fake. With fewer than 40 trades the script warns that the result is noise, matching the trade-count gate in the log.
