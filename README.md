@@ -32,6 +32,7 @@ No edge survived the gates without being carved out of an earlier failure. Bitco
 
 ## Files
 - `research-log.md` : the full log
+- `docs/Backtest_Honesty_Checklist.md` : a free one-page checklist for testing a trading idea honestly
 - `tools/analysis.py` : reads a CSV of trades and prints win rate, expectancy (R), profit factor and drawdown
 - `examples/sample_trades_FAKE.csv` : made-up sample rows, only to show the format
 - `docs/Final_Verdict_and_Plan.pdf` : one-page verdict and plan
